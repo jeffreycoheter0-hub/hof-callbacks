@@ -9,6 +9,10 @@ const methods = {
   },
   isEven: (number) => {
     return number % 2 === 0;
+  },
+  numberOfMethods: 3,
+  isOdd: (num) => {
+    return num % 2 === 1;
   }
 };
 

@@ -14,6 +14,7 @@ const loopThroughChars = () => {
 };
 
 // Try invoking this function with setInterval every 250ms (4x / second)
+// setInterval(loopThroughChars, 250);
 
 // --------------------------
 // Example 2: Animate an alien that bounces across the screen
@@ -42,3 +43,4 @@ const animateAlien = () => {
 };
 
 // Try invoking this function with setInterval every 20ms (50x / second)
+setInterval(animateAlien, 20); 

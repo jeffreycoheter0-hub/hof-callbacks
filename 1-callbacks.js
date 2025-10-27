@@ -14,10 +14,19 @@ greet('Ada');
 // --------------------------
 
 // Example 2a: setInterval
-const tick = () => {
+const tick = () => { // tick === "callback function"
   console.log("Tick");
 }
-setInterval(tick, 1000);
+
+let count = 1;
+console.log(count);
+const incrementCount = () => {
+  // When called, increment count and print it out
+  count++;
+  console.log(count);
+}
+// setInterval === "higher order function"
+setInterval(incrementCount, 1000); // 1000ms === 1s
 
 // Example 2b: setTimeout
 setTimeout(() => {
